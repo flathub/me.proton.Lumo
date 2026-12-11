@@ -63,6 +63,32 @@
     </requires>
 
     <releases>
+        <release version="0.5.12" date="2026-12-11">
+            <url type="details">https://github.com/ProtonLumo/lumo-desktop/blob/master/release-notes.md#0512</url>
+            <description>
+                <p>New</p>
+                <ul>
+                    <li>Proton Mail: read attachments. Lumo can now see which attachments a message has (name, type and approximate size) and open one when you ask. Attachments over 5 MB can't be opened.</li>
+                    <li>Proton Mail: send from any of your addresses. Lumo can send from any address of the Proton account signed in to Bridge. Name the address in your conversation; by default, the Bridge login address is used.</li>
+                    <li>Chrome DevTools: other browsers. You can now connect Brave, Microsoft Edge, Chromium or Vivaldi as well as Chrome. Lumo detects the ones installed on your computer on a best-effort basis. Note that Chrome DevTools MCP officially supports only Chrome.</li>
+                    <li>Chrome DevTools: new options. "Run in background" lets Lumo use the browser without opening a window. "Basic tools only" limits Lumo to opening pages, running JavaScript and taking screenshots.</li>
+                </ul>
+                <p>Changed</p>
+                <ul>
+                    <li>Spell checking is off. Text fields no longer show spelling underlines.</li>
+                    <li>Windows: no form autofill. Text fields no longer show suggestions from previously typed entries.</li>
+                    <li>Launch at login opens in the background. When Lumo starts with your computer, it opens in the tray and doesn't show its window.</li>
+                    <li>Windows: tray icon clicks. Left-click the tray icon to open Lumo, and right-click to open its menu, like other Windows apps.</li>
+                </ul>
+                <p>Fixed</p>
+                <ul>
+                    <li>Windows: sign-in browser opens more reliably. On some computers the sign-in page didn't open in your browser. Lumo now opens it a different way, and tells you on the sign-in screen if the browser still can't be opened.</li>
+                    <li>Proton Mail: clearer error when sign-in to Bridge fails. A wrong Bridge password is now reported as a connection problem, not as "Bridge rejected the email".</li>
+                    <li>Linux: undo and redo. Ctrl+Z and Ctrl+Y work again in text fields.</li>
+                    <li>Linux: drag and drop, and pasting files. You can drop files onto Lumo or paste them. Previously, WebKitGTK kept them from reaching Lumo.</li>
+                </ul>
+            </description>
+        </release>
         <release version="0.5.11" date="2026-12-01">
             <url type="details">https://github.com/ProtonLumo/lumo-desktop/blob/master/changelog.md#0511</url>
             <description>
