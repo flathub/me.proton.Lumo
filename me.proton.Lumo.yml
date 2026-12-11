@@ -56,4 +56,4 @@ modules:
       - type: file
         path: me.proton.Lumo.metainfo.xml
       - type: patch
-        path: 0001-Disable-update-buttons.patch
+        path: 0001-Disable-updates.patch

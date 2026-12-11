@@ -1,0 +1,25 @@
+From 8c129560adbc99ce8c3f03b54797e7bc17e1c7e8 Mon Sep 17 00:00:00 2001
+From: Maledict <forgejo.entire378@passinbox.com>
+Date: Fri, 11 Dec 2026 17:23:51 +0100
+Subject: [PATCH] Disable updates
+
+---
+ src-tauri/Cargo.toml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src-tauri/Cargo.toml b/src-tauri/Cargo.toml
+index b5d6fb4..bbaafec 100644
+--- a/src-tauri/Cargo.toml
++++ b/src-tauri/Cargo.toml
+@@ -68,7 +68,7 @@ tauri-plugin-wdio-webdriver = { version = "=1.5.1", optional = true }
+ tauri-plugin-wdio = { version = "=1.5.1", optional = true }
+ 
+ [features]
+-default = ["updater"]
++default = []
+ updater = ["dep:tauri-plugin-updater", "dep:semver"]
+ test-utils = []
+ # Explicit opt-in: automation is absent from ordinary application builds.
+-- 
+2.56.1
+
