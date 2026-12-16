@@ -16,6 +16,7 @@ finish-args:
   - --share=network
   - --socket=pulseaudio # Microphone
   - --talk-name=org.kde.StatusNotifierWatcher # Tray icon
+  - --filesystem=xdg-download
   - --filesystem=xdg-run/tray-icon:create # Tray icon image
   - --own-name=me.proton.lumo-app.SingleInstance
 
